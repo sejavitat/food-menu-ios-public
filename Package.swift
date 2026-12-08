@@ -3,50 +3,37 @@
 
 import PackageDescription
 
+// Frameworks gerados com Flutter 3.32.8 a partir de flutter_menu_food_substitution
+// (flutter build ios-framework --xcframework --no-debug --no-profile).
 let package = Package(
     name: "foodMenuiOS",
     products: [
         .library(
             name: "foodMenuiOS",
-            targets: ["App",
-                      "Flutter",
-                      "FlutterPluginRegistrant",
-                      "video_player",
-                      "wakelock",
-                      "webview_flutter"]),
+            targets: ["App", "Flutter", "FlutterPluginRegistrant", "url_launcher_ios"]),
     ],
     dependencies: [
     ],
-        targets: [
+    targets: [
         .binaryTarget(
             name: "App",
-            url: "https://github.com/sejavitat/food-menu-ios-public/releases/download/1.1.2/App.xcframework.zip",
-            checksum: "00b1bbe3f1a577ec5a68812ba47e433d0696008fca0db1ddbbfe5d59654d4d84"
+            url: "https://github.com/sejavitat/food-menu-ios-public/releases/download/1.2.0/App.xcframework.zip",
+            checksum: "f36e539b6c2c4e079a8f7663c654628922aa22ae499df6102c11305ad64cd6a5"
         ),
         .binaryTarget(
             name: "Flutter",
-            url: "https://github.com/sejavitat/food-menu-ios-public/releases/download/1.1.2/Flutter.xcframework.zip",
-            checksum: "0af04e2c90936cd6380b7d2b1bc0a401a0cd5bd9c5ea4703616eb1ff7ad15f82"
+            url: "https://github.com/sejavitat/food-menu-ios-public/releases/download/1.2.0/Flutter.xcframework.zip",
+            checksum: "53734ff39ad1dd98d99cbd92f4f281ed8a87eb434989f7ed736bdd6311031551"
         ),
         .binaryTarget(
             name: "FlutterPluginRegistrant",
-            url: "https://github.com/sejavitat/food-menu-ios-public/releases/download/1.1.2/FlutterPluginRegistrant.xcframework.zip",
-            checksum: "732796d15ddd78c8ea14476fe64aa2b5eab22720ddb99df8a76523341f97260f"
+            url: "https://github.com/sejavitat/food-menu-ios-public/releases/download/1.2.0/FlutterPluginRegistrant.xcframework.zip",
+            checksum: "51761e850d7c4fc84424eb644da993ff17e62c2eebfc6d9df4c087ff7d4a940e"
         ),
         .binaryTarget(
-            name: "video_player",
-            url: "https://github.com/sejavitat/food-menu-ios-public/releases/download/1.1.2/video_player.xcframework.zip",
-            checksum: "21bbbf3d1e299a3168a358cc1a9e5f5aad5d7eda7f254fdb0acc4d4cb90cdaa4"
-        ),
-        .binaryTarget(
-            name: "wakelock",
-            url: "https://github.com/sejavitat/food-menu-ios-public/releases/download/1.1.2/wakelock.xcframework.zip",
-            checksum: "7a537f36a795d96582195365bfdfbe2db6dc05379a4a0675cc9171c1ad62eaee"
-        ),
-        .binaryTarget(
-            name: "webview_flutter",
-            url: "https://github.com/sejavitat/food-menu-ios-public/releases/download/1.1.2/webview_flutter.xcframework.zip",
-            checksum: "72a4b448da3cf9370585ad0ebc3a31008b20e1011e57c6d0fb5e7fb76d619afb"
+            name: "url_launcher_ios",
+            url: "https://github.com/sejavitat/food-menu-ios-public/releases/download/1.2.0/url_launcher_ios.xcframework.zip",
+            checksum: "3ad7af5a07feabe2eba08701fa4a617dff2299b15c2bb549b0db1aa5762b33d5"
         )
     ]
 )
